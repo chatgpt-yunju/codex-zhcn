@@ -8,6 +8,25 @@ OpenAI Codex 桌面应用简体中文汉化包，**无需 Codex++，只要有 Co
 - ✅ **原生菜单汉化** - 47 个命令菜单项 + 37 个硬编码标签
 - ✅ **Web UI 汉化** - 通过内置语言包实现，无需额外脚本
 - ✅ **一键部署** - 双击启动器自动安装
+- ✅ **解压即用** - 下载 zip 压缩包，解压即可使用
+
+## 快速开始
+
+### 方式一：下载完整压缩包（推荐）
+
+1. **下载压缩包**：[codex-zhcn-v1.0.zip](https://github.com/chatgpt-yunju/codex-zhcn/releases/download/v1.0/codex-zhcn-v1.0.zip)
+2. **解压到任意目录**（如 `D:\Codex-zhCN\`）
+3. **双击** `启动 Codex 汉化版.bat`
+4. 输入 `Y` 确认安装，等待完成（约 1-6 分钟）
+5. 之后通过桌面快捷方式 **「Codex (汉化版)」** 启动
+
+### 方式二：克隆仓库
+
+```bash
+git clone https://github.com/chatgpt-yunju/codex-zhcn.git
+```
+
+然后从 Release 下载 `app-modified.asar` 放到仓库目录，再运行启动器。
 
 ## 汉化内容
 
@@ -21,18 +40,10 @@ OpenAI Codex 桌面应用简体中文汉化包，**无需 Codex++，只要有 Co
 - 设置页面、对话框、错误提示等全部汉化
 - 基于官方语言包修改，无需额外注入脚本
 
-## 使用方法
-
-### 快速开始
-
-1. 确保已从 Microsoft Store 安装 Codex（原版）
-2. 双击 `启动 Codex 汉化版.bat`
-3. 输入 `Y` 确认安装，等待完成（约 1-6 分钟）
-4. 之后通过桌面快捷方式「Codex (汉化版)」启动
-
-### 文件说明
+## 文件说明
 
 ```
+Codex-zhCN/
 ├── 启动 Codex 汉化版.bat    ← 双击运行入口
 ├── Codex-zhCN-Launcher.ps1  ← PowerShell 启动脚本
 ├── app-modified.asar        ← 汉化资源包（核心文件）
@@ -87,7 +98,7 @@ OpenAI Codex 桌面应用简体中文汉化包，**无需 Codex++，只要有 Co
 
 - 作者：云炬学长
 - 邮箱：cyjlnK@foxmail.com
-- GitHub：https://github.com/cloudflare-cyj/codex-zhcn
+- GitHub：https://github.com/chatgpt-yunju/codex-zhcn
 
 ## License
 
