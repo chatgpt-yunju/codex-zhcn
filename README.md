@@ -8,25 +8,33 @@ OpenAI Codex 桌面应用简体中文汉化包，**无需 Codex++，只要有 Co
 - ✅ **原生菜单汉化** - 47 个命令菜单项 + 37 个硬编码标签
 - ✅ **Web UI 汉化** - 通过内置语言包实现，无需额外脚本
 - ✅ **一键部署** - 双击启动器自动安装
-- ✅ **解压即用** - 下载 zip 压缩包，解压即可使用
+- ✅ **EXE 启动器** - 免去 .bat 关联问题，纯净 Windows 也能用
 
 ## 快速开始
 
-### 方式一：下载完整压缩包（推荐）
+### 方式一：EXE 启动器（最推荐）
 
-1. **下载压缩包**：[codex-zhcn-v1.0.zip](https://github.com/chatgpt-yunju/codex-zhcn/releases/download/v1.0/codex-zhcn-v1.0.zip)
+1. **下载压缩包**：[codex-zhcn-v1.0-exe.zip](https://github.com/chatgpt-yunju/codex-zhcn/releases/download/v1.0/codex-zhcn-v1.0-exe.zip)
 2. **解压到任意目录**（如 `D:\Codex-zhCN\`）
-3. **双击** `启动 Codex 汉化版.bat`
+3. **双击** `Codex-zhCN-Launcher.exe`
 4. 输入 `Y` 确认安装，等待完成（约 1-6 分钟）
 5. 之后通过桌面快捷方式 **「Codex (汉化版)」** 启动
 
-### 方式二：克隆仓库
+### 方式二：PowerShell 启动器
+
+1. **下载压缩包**：[codex-zhcn-v1.0.zip](https://github.com/chatgpt-yunju/codex-zhcn/releases/download/v1.0/codex-zhcn-v1.0.zip)
+2. **解压到任意目录**（如 `D:\Codex-zhCN\`）
+3. 在解压目录按住 `Shift` + 右键 → 选择「**在此处打开 PowerShell 窗口**」
+4. 执行：`Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass; .\Codex-zhCN-Launcher.ps1`
+5. 输入 `Y` 确认安装
+
+### 方式三：克隆仓库
 
 ```bash
 git clone https://github.com/chatgpt-yunju/codex-zhcn.git
 ```
 
-然后从 Release 下载 `app-modified.asar` 放到仓库目录，再运行启动器。
+从 Release 下载 `app-modified.asar` 放到仓库目录，然后运行 `Codex-zhCN-Launcher.exe`。
 
 ## 汉化内容
 
@@ -42,14 +50,24 @@ git clone https://github.com/chatgpt-yunju/codex-zhcn.git
 
 ## 文件说明
 
+### 发布版本（EXE 版）
 ```
 Codex-zhCN/
-├── 启动 Codex 汉化版.bat    ← 双击运行入口
-├── Codex-zhCN-Launcher.ps1  ← PowerShell 启动脚本
-├── app-modified.asar        ← 汉化资源包（核心文件）
-├── install-codex-zhcn.ps1   ← 可选安装脚本
-├── 使用教程.txt             ← 详细教程
-└── README.md                ← 本文件
+├── Codex-zhCN-Launcher.exe   ← 双击运行（轻量启动器，9KB）
+├── app-modified.asar         ← 汉化资源包（核心文件）
+├── Codex-zhCN-Launcher.ps1   ← PowerShell 启动脚本
+├── install-codex-zhcn.ps1    ← 可选安装脚本
+├── 启动汉化版.cmd             ← CMD 启动器
+├── 使用教程.txt              ← 详细教程
+└── README.md                 ← 本文件
+```
+
+### 源码
+```
+src/
+├── Codex-zhCN-Launcher.cs    ← C# 启动器源码
+├── Codex-zhCN-Launcher.ps1   ← PowerShell 启动器
+└── install-codex-zhcn.ps1    ← 安装脚本
 ```
 
 ## 工作原理

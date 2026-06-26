@@ -10,38 +10,39 @@
 
 【二、文件说明】
 
-├── 启动 Codex 汉化版.bat    ← 双击运行（入口）
-├── Codex-zhCN-Launcher.ps1  ← PowerShell 启动脚本
-├── app-modified.asar        ← 汉化资源包（必须保留）
-├── install-codex-zhcn.ps1   ← 可选安装脚本
-└── 使用教程.txt             ← 本文件
+EXE 版（推荐）：
+├── Codex-zhCN-Launcher.exe   ← 双击运行入口（轻量 9KB）
+├── app-modified.asar         ← 汉化资源包（必须）
+├── Codex-zhCN-Launcher.ps1   ← PowerShell 启动脚本（备用）
+├── 启动汉化版.cmd            ← CMD 启动器（备用）
+├── install-codex-zhcn.ps1    ← 可选安装脚本
+├── 使用教程.txt              ← 本文件
+└── README.md                 ← 项目说明
 
 【三、部署步骤】
 
-Step 1: 复制文件
+方式 A：EXE 启动器（推荐）
 -----------------
-将整个文件夹复制到目标电脑的任意位置
-（如 D:\Codex-zhCN\ 或 C:\Tools\Codex-zhCN\）
+1. 双击 `Codex-zhCN-Launcher.exe`
+2. 提示「是否开始安装？(Y/n)」时输入 Y 并回车
+3. 等待安装完成（约 1-6 分钟）
+4. 桌面出现「Codex (汉化版)」快捷方式
 
-Step 2: 双击运行
+方式 B：PowerShell 启动器
 -----------------
-双击「启动 Codex 汉化版.bat」
+1. 在文件夹内按住 Shift + 右键空白处
+2. 选择「在此处打开 PowerShell 窗口」
+3. 执行：
+   ```
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+   .\Codex-zhCN-Launcher.ps1
+   ```
+4. 输入 Y 确认安装
 
-首次运行会提示：
-"是否开始安装？(Y/n)"
-
-输入 Y 并按回车，等待安装完成（约 1-6 分钟）
-
-Step 3: 完成安装
+方式 C：CMD 启动器
 -----------------
-安装完成后：
-- 桌面会创建「Codex (汉化版)」快捷方式
-- 开始菜单会创建「Codex 汉化版」文件夹
-- 自动启动汉化版 Codex
-
-Step 4: 日常使用
------------------
-之后直接双击桌面的「Codex (汉化版)」即可
+1. 双击 `启动汉化版.cmd`
+2. 等待启动器运行
 
 【四、汉化内容】
 
@@ -51,9 +52,9 @@ Step 4: 日常使用
 - 撤销、重做、剪切、复制、粘贴、删除、全选
 - 放大、缩小、实际大小、切换全屏
 
-Web UI（通过 Codex++ 脚本）：
-- 300+ 条界面翻译
-- 动态监听，新面板自动汉化
+Web UI：
+- 设置页面、对话框、错误提示等全部汉化
+- 基于官方语言包修改
 
 【五、注意事项】
 
@@ -63,8 +64,6 @@ Web UI（通过 Codex++ 脚本）：
 4. 汉化版安装位置：%LOCALAPPDATA%\Codex-zh-CN\
 
 【六、更新方法】
-
-如果 Codex 原版更新了：
 
 方法 A - 重新安装：
   双击启动器，选择 Y 重新安装
@@ -79,13 +78,16 @@ Web UI（通过 Codex++ 脚本）：
 解决：先从 Microsoft Store 安装原版 Codex
 
 问题：菜单仍有英文
-解决：确保 app-modified.asar 与启动脚本在同一目录
+解决：确保 app-modified.asar 与启动器在同一目录
 
-问题：启动器窗口闪退
-解决：右键 bat 文件 → 以管理员身份运行
+问题：双击 EXE 闪退
+解决：右键 EXE → 以管理员身份运行
 
 问题：复制进度卡住
 解决：耐心等待，复制 1.6GB 文件需要时间
+
+问题：提示「未找到 Codex 安装位置」
+解决：以管理员身份运行启动器
 
 【八、卸载方法】
 
@@ -99,15 +101,13 @@ Web UI（通过 Codex++ 脚本）：
 （原版 Codex 不受影响）
 
 =====================================
-  版本信息
+  作者信息
 =====================================
-
-汉化版本：基于 Codex v26.616.9593.0
-汉化内容：47 个命令菜单项 + 37 个硬编码标签
-制作日期：2026-06-26
 
 作者：云炬学长
 邮箱：cyjlnK@foxmail.com
-GitHub：https://github.com/cloudflare-cyj/codex-zhcn
+GitHub：https://github.com/chatgpt-yunju/codex-zhcn
+版本：v1.0
+日期：2026-06-26
 
 =====================================
